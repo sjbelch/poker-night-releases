@@ -1,0 +1,17 @@
+{
+  "version": "1.4.0",
+  "date": "2026-12-05",
+  "notes": [
+    "Add a night played without the app: on Past nights, choose the date and who played, then type in places, knockouts, and rebuys.",
+    "Season standings no longer show money won. This applies on screen, in shared results, and in the Excel file. Each night still shows what it paid.",
+    "Runs on a newer version of Electron, the engine underneath the app, with the latest security fixes. This version has to be installed with the full installer once. Updates after it come through the app."
+  ],
+  "minElectron": "45.4.1",
+  "electron": "45.4.1",
+  "app": {
+    "url": "https://github.com/sjbelch/poker-night-releases/releases/download/v1.4.0/poker-night-app-1.4.0.zip",
+    "sha256": "37943d333b3f255d491156b009a330c21f5972542f0b0be493ad669888c6d080",
+    "size": 2711367
+  },
+  "page": "https://github.com/sjbelch/poker-night-releases/releases/tag/v1.4.0"
+}

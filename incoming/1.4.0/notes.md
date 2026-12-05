@@ -1,0 +1,3 @@
+- Add a night played without the app: on Past nights, choose the date and who played, then type in places, knockouts, and rebuys.
+- Season standings no longer show money won. This applies on screen, in shared results, and in the Excel file. Each night still shows what it paid.
+- Runs on a newer version of Electron, the engine underneath the app, with the latest security fixes. This version has to be installed with the full installer once. Updates after it come through the app.
