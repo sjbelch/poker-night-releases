@@ -1,0 +1,15 @@
+{
+  "version": "1.4.1",
+  "date": "2026-12-06",
+  "notes": [
+    "Past nights now show how much each night added to the TOC pot, next to the prize pool."
+  ],
+  "minElectron": "45.4.1",
+  "electron": "45.4.1",
+  "app": {
+    "url": "https://github.com/sjbelch/poker-night-releases/releases/download/v1.4.1/poker-night-app-1.4.1.zip",
+    "sha256": "3af0e95c8102c6f77adf2a3948d1bbe7a2b9731bc0dbe2e3b7799d5ce2e05fb2",
+    "size": 2711417
+  },
+  "page": "https://github.com/sjbelch/poker-night-releases/releases/tag/v1.4.1"
+}

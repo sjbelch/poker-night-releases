@@ -1,0 +1,1 @@
+- Past nights now show how much each night added to the TOC pot, next to the prize pool.
