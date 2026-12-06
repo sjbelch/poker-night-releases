@@ -1,0 +1,16 @@
+{
+  "version": "1.4.2",
+  "date": "2026-12-06",
+  "notes": [
+    "Past nights has a cleaner layout: one row per night with the winner, high hand, rebuys, prize pool and TOC pot in lined-up columns.",
+    "Each season shows its totals at the top: nights played, prize pools, and money added to the TOC pot."
+  ],
+  "minElectron": "45.4.1",
+  "electron": "45.4.1",
+  "app": {
+    "url": "https://github.com/sjbelch/poker-night-releases/releases/download/v1.4.2/poker-night-app-1.4.2.zip",
+    "sha256": "c0a71b96301b13ebe74c0b82e2fb5409e25119d047e8758fae5b8e07a93d557d",
+    "size": 2712149
+  },
+  "page": "https://github.com/sjbelch/poker-night-releases/releases/tag/v1.4.2"
+}

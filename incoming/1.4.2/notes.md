@@ -1,0 +1,2 @@
+- Past nights has a cleaner layout: one row per night with the winner, high hand, rebuys, prize pool and TOC pot in lined-up columns.
+- Each season shows its totals at the top: nights played, prize pools, and money added to the TOC pot.
